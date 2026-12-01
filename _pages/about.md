@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a 3rd year PhD Student in the [Global Rivers Group](https://globalriversgroup.com) in the Department of Geosciences at Virginia Tech.
+I am a 3rd year PhD Candidate in the [Global Rivers Group](https://globalriversgroup.com) in the Department of Geosciences at Virginia Tech.
 
 <img src="https://wherediddavidgo.github.io/images/rivermask.png" class="img-right" alt="Example river mask">
 
