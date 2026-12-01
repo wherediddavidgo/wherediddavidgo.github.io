@@ -3,8 +3,7 @@ permalink: /agu_2026_gifs/
 title: "AGU 2026 GIFs"
 author_profile: true
 redirect_from: 
-  - /agu_2026_gifs/
-  - /agu_2026_gifs.html
+  - /agu_2026_gifs
 ---
 
 # Mississippi River network expanding uniformly from 0th flow decile to 9th flow decile.
