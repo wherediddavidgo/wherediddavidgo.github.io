@@ -1,5 +1,5 @@
 ---
-permalink: /
+permalink: /agu_2026_gifs/
 title: "AGU 2026 GIFs"
 author_profile: true
 redirect_from: 
