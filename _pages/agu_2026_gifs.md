@@ -11,4 +11,4 @@ redirect_from:
 <img src="https://wherediddavidgo.github.io/images/uniform_animated.gif" alt="Uniformly expanding network">
 
 # Mississippi River network expanding and contracting according to monthly discharge variability.
-<img src="https://wherediddavidgo.github.io/images/monthly_animated.gif" alt="Monthly expanding and contracting network">
+<img src="https://wherediddavidgo.github.io/images/month_animated.gif" alt="Monthly expanding and contracting network">

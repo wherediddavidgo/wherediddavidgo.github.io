@@ -26,8 +26,8 @@ main:
   - title: "Education and Research Experience"
     url: /ere/
     
-  - title: "CV"
-    url: /cv/
+  # - title: "CV"
+  #   url: /cv/
     
   # - title: "CV"
   #   url: /cv-json/
